@@ -1,0 +1,38 @@
+
+=== RRC PAPR & CUBIC METRIC (alpha=0.25, 8x oversampling, N=200000 syms) ===
+  BPSK                 disc= 0.00 dB | RRC 99%= 4.34  99.9%= 4.81  99.99%= 4.99 dB | CM=1.54 dB
+  QPSK-interleaved     disc= 0.00 dB | RRC 99%= 3.46  99.9%= 4.25  99.99%= 4.65 dB | CM=0.48 dB
+  8PSK-interleaved     disc= 0.00 dB | RRC 99%= 3.36  99.9%= 4.03  99.99%= 4.41 dB | CM=0.49 dB
+  F8-Frob-blockseq     disc= 0.00 dB | RRC 99%= 3.45  99.9%= 4.05  99.99%= 4.21 dB | CM=0.68 dB
+  16PSK-interleaved    disc= 0.00 dB | RRC 99%= 3.36  99.9%= 4.05  99.99%= 4.40 dB | CM=0.48 dB
+  LCD1357-blockseq     disc= 0.00 dB | RRC 99%= 3.46  99.9%= 4.04  99.99%= 4.87 dB | CM=0.60 dB
+  F16-Frob-blockseq    disc= 0.00 dB | RRC 99%= 3.24  99.9%= 3.89  99.99%= 4.43 dB | CM=0.46 dB
+  32PSK-interleaved    disc= 0.00 dB | RRC 99%= 3.37  99.9%= 4.05  99.99%= 4.42 dB | CM=0.49 dB
+  F32-Frob-blockseq    disc= 0.00 dB | RRC 99%= 2.97  99.9%= 3.79  99.99%= 4.14 dB | CM=0.20 dB
+  BOV-3D-interleaved   disc= 4.38 dB | RRC 99%= 6.51  99.9%= 7.70  99.99%= 8.38 dB | CM=4.54 dB
+  BOV-3D-blockseq      disc= 4.38 dB | RRC 99%= 5.86  99.9%= 6.37  99.99%= 6.53 dB | CM=3.98 dB
+  BOV-4D-interleaved   disc= 5.09 dB | RRC 99%= 6.68  99.9%= 7.82  99.99%= 8.67 dB | CM=4.55 dB
+  BOV-4D-blockseq      disc= 5.10 dB | RRC 99%= 6.18  99.9%= 6.86  99.99%= 7.13 dB | CM=4.11 dB
+  BOV-5D-interleaved   disc= 6.45 dB | RRC 99%= 7.42  99.9%= 8.51  99.99%= 9.38 dB | CM=5.36 dB
+  BOV-5D-blockseq      disc= 6.43 dB | RRC 99%= 7.05  99.9%= 7.68  99.99%= 8.22 dB | CM=4.99 dB
+  Golden-QPSK-interl   disc= 2.77 dB | RRC 99%= 4.62  99.9%= 5.66  99.99%= 6.40 dB | CM=2.00 dB
+  16QAM-interleaved    disc= 2.55 dB | RRC 99%= 4.46  99.9%= 5.48  99.99%= 6.19 dB | CM=1.74 dB
+
+=== RRC PAPR & CUBIC METRIC (alpha=0.35, 8x oversampling, N=200000 syms) ===
+  BPSK                 disc= 0.00 dB | RRC 99%= 3.60  99.9%= 3.84  99.99%= 3.97 dB | CM=1.15 dB
+  QPSK-interleaved     disc= 0.00 dB | RRC 99%= 3.00  99.9%= 3.56  99.99%= 3.74 dB | CM=0.30 dB
+  8PSK-interleaved     disc= 0.00 dB | RRC 99%= 2.84  99.9%= 3.34  99.99%= 3.60 dB | CM=0.30 dB
+  F8-Frob-blockseq     disc= 0.00 dB | RRC 99%= 2.91  99.9%= 3.16  99.99%= 3.31 dB | CM=0.49 dB
+  16PSK-interleaved    disc= 0.00 dB | RRC 99%= 2.86  99.9%= 3.33  99.99%= 3.56 dB | CM=0.30 dB
+  LCD1357-blockseq     disc= 0.00 dB | RRC 99%= 2.89  99.9%= 3.24  99.99%= 3.65 dB | CM=0.38 dB
+  F16-Frob-blockseq    disc= 0.00 dB | RRC 99%= 2.77  99.9%= 3.16  99.99%= 3.32 dB | CM=0.28 dB
+  32PSK-interleaved    disc= 0.00 dB | RRC 99%= 2.86  99.9%= 3.34  99.99%= 3.56 dB | CM=0.30 dB
+  F32-Frob-blockseq    disc= 0.00 dB | RRC 99%= 2.59  99.9%= 3.16  99.99%= 3.46 dB | CM=0.13 dB
+  BOV-3D-interleaved   disc= 4.36 dB | RRC 99%= 6.37  99.9%= 7.23  99.99%= 7.72 dB | CM=4.46 dB
+  BOV-3D-blockseq      disc= 4.38 dB | RRC 99%= 5.93  99.9%= 6.24  99.99%= 6.48 dB | CM=4.03 dB
+  BOV-4D-interleaved   disc= 5.10 dB | RRC 99%= 6.66  99.9%= 7.49  99.99%= 8.10 dB | CM=4.50 dB
+  BOV-4D-blockseq      disc= 5.10 dB | RRC 99%= 6.30  99.9%= 6.86  99.99%= 7.16 dB | CM=4.16 dB
+  BOV-5D-interleaved   disc= 6.45 dB | RRC 99%= 7.48  99.9%= 8.38  99.99%= 9.01 dB | CM=5.37 dB
+  BOV-5D-blockseq      disc= 6.43 dB | RRC 99%= 7.21  99.9%= 7.87  99.99%= 8.13 dB | CM=5.04 dB
+  Golden-QPSK-interl   disc= 2.77 dB | RRC 99%= 4.54  99.9%= 5.30  99.99%= 5.89 dB | CM=1.94 dB
+  16QAM-interleaved    disc= 2.55 dB | RRC 99%= 4.35  99.9%= 5.10  99.99%= 5.63 dB | CM=1.68 dB

@@ -1,0 +1,17 @@
+signal,bits,method,input_bytes,compressed_bytes,basis_count,nonidentity_windows
+total_acc,16,zstd_only,2263296,2073203,,
+total_acc,16,baseline,2263296,1624775,1,0
+total_acc,16,F7,2263296,1627147,19,146
+total_acc,16,shears,2263296,1621537,19,1502
+total_acc,32,zstd_only,4526592,4191594,,
+total_acc,32,baseline,4526592,3487619,1,0
+total_acc,32,F7,4526592,3488966,19,503
+total_acc,32,shears,4526592,3482614,19,2148
+body_gyro,16,zstd_only,2263296,2047594,,
+body_gyro,16,baseline,2263296,1747239,1,0
+body_gyro,16,F7,2263296,1749987,19,51
+body_gyro,16,shears,2263296,1743069,19,1590
+body_gyro,32,zstd_only,4526592,4357556,,
+body_gyro,32,baseline,4526592,3997133,1,0
+body_gyro,32,F7,4526592,3999985,19,35
+body_gyro,32,shears,4526592,3999358,19,265

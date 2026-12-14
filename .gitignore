@@ -1,0 +1,37 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.out
+c_lib/test_frobenius_mod
+c_lib/libfrobenius_mod.a
+experiments/search_f16_f32
+experiments/deep_search_m4_m5
+experiments/sim_rayleigh
+experiments/sim_papr_rrc
+experiments/sim_llr_fec
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Lean
+lean/.lake/
+*.olean
+*.ilean
+*.c.trace
+
+# LaTeX intermediates
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk
+
+# macOS
+.DS_Store

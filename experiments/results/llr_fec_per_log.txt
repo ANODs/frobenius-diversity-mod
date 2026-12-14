@@ -1,0 +1,87 @@
+=== 1. EXTENDED HAMMING (8,4) + CRC-16 (Ultra-Low-Complexity IoT FEC, Soft Log-MAP) ===
+  Ham84   LogMAP F8-Frob          Eb/N0= 4.0dB | pkt_err= 99895/200000 PER=49.94750% BER= 1.92211% | Eeff/N0= 7.975 dB
+  Ham84   LogMAP Lin-123          Eb/N0= 4.0dB | pkt_err=102966/200000 PER=51.48300% BER= 1.96702% | Eeff/N0= 8.110 dB
+  Ham84   LogMAP LCD-113          Eb/N0= 4.0dB | pkt_err=106955/200000 PER=53.47750% BER= 2.01434% | Eeff/N0= 8.292 dB
+  Ham84   LogMAP LCD-1357         Eb/N0= 4.0dB | pkt_err=103348/200000 PER=51.67400% BER= 2.15848% | Eeff/N0= 8.127 dB
+  Ham84   LogMAP F16-Frob         Eb/N0= 4.0dB | pkt_err=100959/200000 PER=50.47950% BER= 2.05102% | Eeff/N0= 8.021 dB
+  Ham84   LogMAP F32-Frob         Eb/N0= 4.0dB | pkt_err=104827/200000 PER=52.41350% BER= 2.25463% | Eeff/N0= 8.194 dB
+  Ham84   LogMAP LCD-1351113      Eb/N0= 4.0dB | pkt_err=104848/200000 PER=52.42400% BER= 2.22148% | Eeff/N0= 8.195 dB
+  Ham84   LogMAP BPSK-ref         Eb/N0= 4.0dB | pkt_err=147738/200000 PER=73.86900% BER= 3.23791% | Eeff/N0=10.798 dB
+  Ham84   LogMAP F8-Frob          Eb/N0= 6.0dB | pkt_err= 20638/200000 PER=10.31900% BER= 0.28544% | Eeff/N0= 7.442 dB
+  Ham84   LogMAP Lin-123          Eb/N0= 6.0dB | pkt_err= 22300/200000 PER=11.15000% BER= 0.30853% | Eeff/N0= 7.483 dB
+  Ham84   LogMAP LCD-113          Eb/N0= 6.0dB | pkt_err= 26428/200000 PER=13.21400% BER= 0.36160% | Eeff/N0= 7.585 dB
+  Ham84   LogMAP LCD-1357         Eb/N0= 6.0dB | pkt_err= 19430/200000 PER= 9.71500% BER= 0.28185% | Eeff/N0= 7.413 dB
+  Ham84   LogMAP F16-Frob         Eb/N0= 6.0dB | pkt_err= 18780/200000 PER= 9.39000% BER= 0.27075% | Eeff/N0= 7.397 dB
+  Ham84   LogMAP F32-Frob         Eb/N0= 6.0dB | pkt_err= 16884/200000 PER= 8.44200% BER= 0.24188% | Eeff/N0= 7.352 dB
+  Ham84   LogMAP LCD-1351113      Eb/N0= 6.0dB | pkt_err= 18013/200000 PER= 9.00650% BER= 0.25907% | Eeff/N0= 7.379 dB
+  Ham84   LogMAP BPSK-ref         Eb/N0= 6.0dB | pkt_err= 73385/200000 PER=36.69250% BER= 1.12722% | Eeff/N0= 8.955 dB
+  Ham84   LogMAP F8-Frob          Eb/N0= 8.0dB | pkt_err=  1752/200000 PER= 0.87600% BER= 0.02232% | Eeff/N0= 9.007 dB
+  Ham84   LogMAP Lin-123          Eb/N0= 8.0dB | pkt_err=  2008/200000 PER= 1.00400% BER= 0.02555% | Eeff/N0= 9.013 dB
+  Ham84   LogMAP LCD-113          Eb/N0= 8.0dB | pkt_err=  2766/200000 PER= 1.38300% BER= 0.03513% | Eeff/N0= 9.030 dB
+  Ham84   LogMAP LCD-1357         Eb/N0= 8.0dB | pkt_err=  1185/200000 PER= 0.59250% BER= 0.01578% | Eeff/N0= 8.995 dB
+  Ham84   LogMAP F16-Frob         Eb/N0= 8.0dB | pkt_err=  1168/200000 PER= 0.58400% BER= 0.01518% | Eeff/N0= 8.995 dB
+  Ham84   LogMAP F32-Frob         Eb/N0= 8.0dB | pkt_err=   739/200000 PER= 0.36950% BER= 0.00976% | Eeff/N0= 8.985 dB
+  Ham84   LogMAP LCD-1351113      Eb/N0= 8.0dB | pkt_err=   938/200000 PER= 0.46900% BER= 0.01254% | Eeff/N0= 8.990 dB
+  Ham84   LogMAP BPSK-ref         Eb/N0= 8.0dB | pkt_err= 23856/200000 PER=11.92800% BER= 0.31591% | Eeff/N0= 9.521 dB
+  Ham84   LogMAP F8-Frob          Eb/N0=10.0dB | pkt_err=   135/400000 PER= 0.03375% BER= 0.00091% | Eeff/N0=10.971 dB
+  Ham84   LogMAP Lin-123          Eb/N0=10.0dB | pkt_err=   183/400000 PER= 0.04575% BER= 0.00117% | Eeff/N0=10.971 dB
+  Ham84   LogMAP LCD-113          Eb/N0=10.0dB | pkt_err=   324/400000 PER= 0.08100% BER= 0.00219% | Eeff/N0=10.973 dB
+  Ham84   LogMAP LCD-1357         Eb/N0=10.0dB | pkt_err=    70/400000 PER= 0.01750% BER= 0.00047% | Eeff/N0=10.970 dB
+  Ham84   LogMAP F16-Frob         Eb/N0=10.0dB | pkt_err=    45/400000 PER= 0.01125% BER= 0.00026% | Eeff/N0=10.970 dB
+  Ham84   LogMAP F32-Frob         Eb/N0=10.0dB | pkt_err=    26/400000 PER= 0.00650% BER= 0.00017% | Eeff/N0=10.969 dB
+  Ham84   LogMAP LCD-1351113      Eb/N0=10.0dB | pkt_err=    33/400000 PER= 0.00825% BER= 0.00025% | Eeff/N0=10.969 dB
+  Ham84   LogMAP BPSK-ref         Eb/N0=10.0dB | pkt_err= 11703/400000 PER= 2.92575% BER= 0.07397% | Eeff/N0=11.098 dB
+
+=== 2. RATE-1/2 K=7 CONVOLUTIONAL (171,133) + CRC-16 (Soft Log-MAP) ===
+  ConvK7  LogMAP F8-Frob          Eb/N0= 3.0dB | pkt_err= 33926/200000 PER=16.96300% BER= 3.09892% | Eeff/N0= 4.776 dB
+  ConvK7  LogMAP Lin-123          Eb/N0= 3.0dB | pkt_err= 34607/200000 PER=17.30350% BER= 3.02232% | Eeff/N0= 4.794 dB
+  ConvK7  LogMAP LCD-113          Eb/N0= 3.0dB | pkt_err= 31446/200000 PER=15.72300% BER= 2.41559% | Eeff/N0= 4.712 dB
+  ConvK7  LogMAP LCD-1357         Eb/N0= 3.0dB | pkt_err= 57027/200000 PER=28.51350% BER= 5.05912% | Eeff/N0= 5.427 dB
+  ConvK7  LogMAP F16-Frob         Eb/N0= 3.0dB | pkt_err= 50672/200000 PER=25.33600% BER= 4.26373% | Eeff/N0= 5.238 dB
+  ConvK7  LogMAP F32-Frob         Eb/N0= 3.0dB | pkt_err= 61913/200000 PER=30.95650% BER= 7.26299% | Eeff/N0= 5.578 dB
+  ConvK7  LogMAP LCD-1351113      Eb/N0= 3.0dB | pkt_err= 59646/200000 PER=29.82300% BER= 6.78374% | Eeff/N0= 5.507 dB
+  ConvK7  LogMAP BPSK-ref         Eb/N0= 3.0dB | pkt_err= 49433/200000 PER=24.71650% BER= 3.66753% | Eeff/N0= 5.202 dB
+  ConvK7  LogMAP F8-Frob          Eb/N0= 4.0dB | pkt_err=  6263/200000 PER= 3.13150% BER= 0.43441% | Eeff/N0= 5.107 dB
+  ConvK7  LogMAP Lin-123          Eb/N0= 4.0dB | pkt_err=  6460/200000 PER= 3.23000% BER= 0.41325% | Eeff/N0= 5.112 dB
+  ConvK7  LogMAP LCD-113          Eb/N0= 4.0dB | pkt_err=  6299/200000 PER= 3.14950% BER= 0.35127% | Eeff/N0= 5.108 dB
+  ConvK7  LogMAP LCD-1357         Eb/N0= 4.0dB | pkt_err= 14785/200000 PER= 7.39250% BER= 0.89007% | Eeff/N0= 5.303 dB
+  ConvK7  LogMAP F16-Frob         Eb/N0= 4.0dB | pkt_err= 12233/200000 PER= 6.11650% BER= 0.68447% | Eeff/N0= 5.243 dB
+  ConvK7  LogMAP F32-Frob         Eb/N0= 4.0dB | pkt_err= 14029/200000 PER= 7.01450% BER= 1.27451% | Eeff/N0= 5.285 dB
+  ConvK7  LogMAP LCD-1351113      Eb/N0= 4.0dB | pkt_err= 13426/200000 PER= 6.71300% BER= 1.16830% | Eeff/N0= 5.271 dB
+  ConvK7  LogMAP BPSK-ref         Eb/N0= 4.0dB | pkt_err= 16062/200000 PER= 8.03100% BER= 0.88836% | Eeff/N0= 5.333 dB
+  ConvK7  LogMAP F8-Frob          Eb/N0= 5.0dB | pkt_err=   654/200000 PER= 0.32700% BER= 0.03252% | Eeff/N0= 5.983 dB
+  ConvK7  LogMAP Lin-123          Eb/N0= 5.0dB | pkt_err=   657/200000 PER= 0.32850% BER= 0.03012% | Eeff/N0= 5.983 dB
+  ConvK7  LogMAP LCD-113          Eb/N0= 5.0dB | pkt_err=   763/200000 PER= 0.38150% BER= 0.03297% | Eeff/N0= 5.986 dB
+  ConvK7  LogMAP LCD-1357         Eb/N0= 5.0dB | pkt_err=  2306/200000 PER= 1.15300% BER= 0.08470% | Eeff/N0= 6.019 dB
+  ConvK7  LogMAP F16-Frob         Eb/N0= 5.0dB | pkt_err=  1813/200000 PER= 0.90650% BER= 0.06634% | Eeff/N0= 6.009 dB
+  ConvK7  LogMAP F32-Frob         Eb/N0= 5.0dB | pkt_err=  1494/200000 PER= 0.74700% BER= 0.10162% | Eeff/N0= 6.002 dB
+  ConvK7  LogMAP LCD-1351113      Eb/N0= 5.0dB | pkt_err=  1454/200000 PER= 0.72700% BER= 0.09183% | Eeff/N0= 6.001 dB
+  ConvK7  LogMAP BPSK-ref         Eb/N0= 5.0dB | pkt_err=  3913/200000 PER= 1.95650% BER= 0.16523% | Eeff/N0= 6.055 dB
+  ConvK7  LogMAP F8-Frob          Eb/N0= 6.0dB | pkt_err=    74/400000 PER= 0.01850% BER= 0.00150% | Eeff/N0= 6.970 dB
+  ConvK7  LogMAP Lin-123          Eb/N0= 6.0dB | pkt_err=    85/400000 PER= 0.02125% BER= 0.00139% | Eeff/N0= 6.970 dB
+  ConvK7  LogMAP LCD-113          Eb/N0= 6.0dB | pkt_err=   106/400000 PER= 0.02650% BER= 0.00171% | Eeff/N0= 6.970 dB
+  ConvK7  LogMAP LCD-1357         Eb/N0= 6.0dB | pkt_err=   451/400000 PER= 0.11275% BER= 0.00578% | Eeff/N0= 6.974 dB
+  ConvK7  LogMAP F16-Frob         Eb/N0= 6.0dB | pkt_err=   355/400000 PER= 0.08875% BER= 0.00460% | Eeff/N0= 6.973 dB
+  ConvK7  LogMAP F32-Frob         Eb/N0= 6.0dB | pkt_err=   133/400000 PER= 0.03325% BER= 0.00338% | Eeff/N0= 6.971 dB
+  ConvK7  LogMAP LCD-1351113      Eb/N0= 6.0dB | pkt_err=   149/400000 PER= 0.03725% BER= 0.00377% | Eeff/N0= 6.971 dB
+  ConvK7  LogMAP BPSK-ref         Eb/N0= 6.0dB | pkt_err=  1554/400000 PER= 0.38850% BER= 0.02605% | Eeff/N0= 6.986 dB
+
+=== 3. LOG-MAP vs MAX-LOG-MAP vs HARD-DECISION ABLATION (Ham84 @ 8 dB & ConvK7 @ 5 dB) ===
+  Ham84   LogMAP F8-Frob          Eb/N0= 8.0dB | pkt_err=  1622/200000 PER= 0.81100% BER= 0.02063% | Eeff/N0= 9.004 dB
+  ConvK7  LogMAP F8-Frob          Eb/N0= 5.0dB | pkt_err=   626/200000 PER= 0.31300% BER= 0.03102% | Eeff/N0= 5.983 dB
+  Ham84   MaxLog F8-Frob          Eb/N0= 8.0dB | pkt_err=  1804/200000 PER= 0.90200% BER= 0.02294% | Eeff/N0= 9.008 dB
+  ConvK7  MaxLog F8-Frob          Eb/N0= 5.0dB | pkt_err=   765/200000 PER= 0.38250% BER= 0.03823% | Eeff/N0= 5.986 dB
+  Ham84   Hard   F8-Frob          Eb/N0= 8.0dB | pkt_err= 46961/200000 PER=23.48050% BER= 0.78973% | Eeff/N0=10.131 dB
+  ConvK7  Hard   F8-Frob          Eb/N0= 5.0dB | pkt_err= 53610/200000 PER=26.80500% BER= 4.81464% | Eeff/N0= 7.324 dB
+  Ham84   LogMAP LCD-1357         Eb/N0= 8.0dB | pkt_err=  1212/200000 PER= 0.60600% BER= 0.01592% | Eeff/N0= 8.995 dB
+  ConvK7  LogMAP LCD-1357         Eb/N0= 5.0dB | pkt_err=  2318/200000 PER= 1.15900% BER= 0.08620% | Eeff/N0= 6.020 dB
+  Ham84   MaxLog LCD-1357         Eb/N0= 8.0dB | pkt_err=  1212/200000 PER= 0.60600% BER= 0.01575% | Eeff/N0= 8.995 dB
+  ConvK7  MaxLog LCD-1357         Eb/N0= 5.0dB | pkt_err=  2672/200000 PER= 1.33600% BER= 0.10497% | Eeff/N0= 6.028 dB
+  Ham84   Hard   LCD-1357         Eb/N0= 8.0dB | pkt_err= 36065/200000 PER=18.03250% BER= 0.64742% | Eeff/N0= 9.833 dB
+  ConvK7  Hard   LCD-1357         Eb/N0= 5.0dB | pkt_err= 70649/200000 PER=35.32450% BER= 5.78047% | Eeff/N0= 7.862 dB
+  Ham84   LogMAP F32-Frob         Eb/N0= 8.0dB | pkt_err=   723/200000 PER= 0.36150% BER= 0.00954% | Eeff/N0= 8.985 dB
+  ConvK7  LogMAP F32-Frob         Eb/N0= 5.0dB | pkt_err=  1452/200000 PER= 0.72600% BER= 0.10220% | Eeff/N0= 6.001 dB
+  Ham84   MaxLog F32-Frob         Eb/N0= 8.0dB | pkt_err=   809/200000 PER= 0.40450% BER= 0.01042% | Eeff/N0= 8.987 dB
+  ConvK7  MaxLog F32-Frob         Eb/N0= 5.0dB | pkt_err=  1826/200000 PER= 0.91300% BER= 0.13487% | Eeff/N0= 6.009 dB
+  Ham84   Hard   F32-Frob         Eb/N0= 8.0dB | pkt_err= 28331/200000 PER=14.16550% BER= 0.48884% | Eeff/N0= 9.632 dB
+  ConvK7  Hard   F32-Frob         Eb/N0= 5.0dB | pkt_err= 60088/200000 PER=30.04400% BER= 6.50012% | Eeff/N0= 7.521 dB

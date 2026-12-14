@@ -1,0 +1,47 @@
+name: CI — C99 Library, Python Verification & Lean 4.36 Proof
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  c99-and-python:
+    name: C99 Library (-Werror) & Python Verification
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and test zero-dependency C99 library
+        run: |
+          make -C c_lib clean
+          make -C c_lib test
+
+      - name: Compile all C99 experiment binaries (-Wall -Wextra -Werror)
+        run: |
+          make -C experiments clean
+          make -C experiments all
+
+      - name: Run zero-dependency Python algebraic & Phase 8 audit
+        run: |
+          python3 experiments/verify_phase8.py
+
+  lean4-formal-proof:
+    name: Standalone Lean 4.36 Formal Verification (0 Mathlib, 0 sorry)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan and Lean 4.36.0
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Audit zero sorry / native_decide / custom axioms
+        run: |
+          ! grep -nE '^[[:space:]]*(axiom\b|.*\bsorry\b|.*native_decide\b)' lean/FrobeniusModOptimality.lean
+
+      - name: Compile lean/FrobeniusModOptimality.lean
+        run: |
+          lean lean/FrobeniusModOptimality.lean
