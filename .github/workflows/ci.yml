@@ -40,7 +40,17 @@ jobs:
 
       - name: Audit zero sorry / native_decide / custom axioms
         run: |
-          ! grep -nE '^[[:space:]]*(axiom\b|.*\bsorry\b|.*native_decide\b)' lean/FrobeniusModOptimality.lean
+          python3 - <<'PY'
+          import re, sys
+          txt = open("lean/FrobeniusModOptimality.lean").read()
+          code = re.sub(r'/-.*?-/', '', txt, flags=re.S)
+          code = re.sub(r'--.*', '', code)
+          bad = re.findall(r'^\s*(?:axiom\b|.*\bsorry\b|.*\bnative_decide\b).*', code, flags=re.M)
+          if bad:
+              print("FAIL: forbidden Lean constructs found:", bad)
+              sys.exit(1)
+          print("PASS: 0 sorry, 0 native_decide, 0 custom axioms in lean/FrobeniusModOptimality.lean")
+          PY
 
       - name: Compile lean/FrobeniusModOptimality.lean
         run: |

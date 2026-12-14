@@ -1,3 +1,4 @@
+#define _POSIX_C_SOURCE 200809L
 /*
  * test_frobenius_mod.c — Comprehensive verification & throughput benchmark
  * for libfrobenius_mod (m = 3, 4, 5).
